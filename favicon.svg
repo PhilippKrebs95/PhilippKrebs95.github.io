@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <g fill="none" stroke="#ff4f00" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- legs -->
+    <path d="M19 40 L9 43 M20 45 L11 51 M24 48 L18 56"/>
+    <path d="M45 40 L55 43 M44 45 L53 51 M40 48 L46 56"/>
+    <!-- arms -->
+    <path d="M20 34 Q13 30 13 22"/>
+    <path d="M44 34 Q51 30 51 22"/>
+    <!-- eye stalks -->
+    <path d="M27 29 L26 23 M37 29 L38 23"/>
+  </g>
+  <!-- claws: pincer shapes -->
+  <path fill="#ff4f00" d="M13 23 C6 22 4 14 8 9 C9 13 11 15 14 15 C14 12 15 9 18 8 C21 13 19 22 13 23 Z"/>
+  <path fill="#ff4f00" d="M51 23 C58 22 60 14 56 9 C55 13 53 15 50 15 C50 12 49 9 46 8 C43 13 45 22 51 23 Z"/>
+  <!-- body -->
+  <ellipse cx="32" cy="39" rx="15" ry="11" fill="#ff4f00"/>
+  <!-- eyes -->
+  <circle cx="26" cy="22" r="3" fill="#ff4f00"/>
+  <circle cx="38" cy="22" r="3" fill="#ff4f00"/>
+</svg>
