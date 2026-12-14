@@ -1,0 +1,6 @@
+Fonts used on this website, self-hosted under the SIL Open Font License, Version 1.1:
+
+Inter Tight — Copyright 2022 The Inter Project Authors (https://github.com/rsms/inter)
+JetBrains Mono — Copyright 2020 The JetBrains Mono Project Authors (https://github.com/JetBrains/JetBrainsMono)
+
+Full license text: https://openfontlicense.org/open-font-license-official-text/
